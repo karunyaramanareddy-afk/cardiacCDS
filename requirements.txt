@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+pydantic
+requests
+pandas
+numpy
+scikit-learn
+xgboost
+shap
+joblib
+psycopg2-binary
+sqlalchemy
+python-dotenv
+streamlit
+plotly
